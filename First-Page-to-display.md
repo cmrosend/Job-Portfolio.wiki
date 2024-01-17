@@ -1,3 +1,1 @@
-index.html
-index.md
-README.md
+index.html then index.md then README.md
